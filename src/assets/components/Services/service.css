@@ -1,0 +1,46 @@
+.services{
+    color: greenyellow;
+   
+}
+.cont{
+    font-size: 60px;
+    color: whitesmoke;
+}
+.divide{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+.none{
+    display: flex;
+    color: whitesmoke;
+   gap: 40px;
+}
+.flag{
+    font-size: 30px;
+}
+.arrow{
+    background-color: #1D1D1D;
+    color: whitesmoke;
+    border: none;
+    border-spacing:200px ;
+}
+.arrow:hover{
+    background-color: greenyellow;
+    color: black;
+
+}
+.danger{
+    display: flex;
+    justify-content: space-around;
+}
+.father{
+    display: flex;
+    flex-direction: column;
+    gap: 200px;
+}
+.line{
+    color: green;
+    
+}

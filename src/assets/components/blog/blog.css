@@ -1,0 +1,23 @@
+.heads{
+    color: greenyellow;
+}
+.local{
+    color: whitesmoke;
+    font-size: 40px;
+}
+.local1{
+    color: whitesmoke;
+    font-size: 40px;
+}
+.local1:hover{
+    color: greenyellow;
+}
+.dialect{
+    border: solid;
+    color: whitesmoke;
+    border-radius: 100px;
+}
+.spain{
+    display: flex;
+    gap: 400px;
+}

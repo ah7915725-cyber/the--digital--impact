@@ -1,0 +1,22 @@
+*{
+    background-color: #141410;
+}
+
+
+.image{
+    display: flex;
+    justify-content: center;
+}
+.paragraph{
+    font-size: 70px;
+    color: whitesmoke;
+}
+.button{
+    border: none;
+    border-radius: 2px;
+    color: whitesmoke;
+}
+.button :hover{
+    color: greenyellow;
+}
+ 
